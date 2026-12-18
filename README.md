@@ -1,28 +1,57 @@
 # Hi, I'm Caitlin 👋
 
-A Computer Science master's student at DePaul University focused on backend software development with full-stack capabilities. I write code for applications in Java and JavaScript, with a focus on building robust backend systems and REST APIs.
+I'm a recent Computer Science master's graduate from DePaul University
+with an interest in Linux, operating systems, and systems administration.
 
-When I'm not coding, I am most likely getting lost in a book, playing video games, or hanging out with my dog!
+While my academic background has primarily focused on software
+development and computer science fundamentals, I've found that I
+particularly enjoy working in the terminal, exploring operating
+systems, and understanding how computers work behind the scenes.
 
-## Tech Stack
+I'm currently shifting my focus toward systems administration and
+IT infrastructure, with the goal of developing practical experience
+in Linux administration, networking, and system troubleshooting.
 
-**Languages:** Java, JavaScript, SQL     
-**Backend Development:** Spring Boot, Node.js, Express.js, REST API Design
-**Databases:** PostgreSQL, MySQL, Database Design      
-**Frontend-UI:** React.js, HTML/CSS, Responsive Web Development      
-**Developer Tools:** Git, Docker, Maven, Linux, GitHub Actions   
-**Systems:** Concurrent Systems, Multi-threading, Socket Programming, Client-Server Architecture, Performance Optimization
+Outside of tech, you'll usually find me reading, playing video games,
+or hanging out with my dog!
 
-## Featured Projects
+## 🛠️ Technical Background
 
-**[Concurrent File Retrieval System](https://github.com/bycait27/file-retrieval-engine)** - Java multi-threaded system achieving ~54 MB/s throughput
+- **Operating Systems:** Linux, macOS
+- **Programming:** Java
+- **Coursework:** Distributed Systems, Computer Systems,
+  Data Structures & Algorithms
+- **Tools:** Git, GitHub
+- **Additional Exposure:** JavaScript, SQL, Docker
 
-**[The Tech Blog](https://github.com/bycait27/tech-blog)** - Full-stack web application with Node.js, Express.js, MySQL
+## 📂 Featured Projects
 
-## Looking For
+### [Concurrent File Retrieval System](https://github.com/bycait27/file-retrieval-engine)
 
-Summer 2026 Software Engineering internships in backend or full-stack development.
+A Java-based multithreaded client-server application developed
+for my Distributed Systems coursework.
+
+Explores concurrency, thread synchronization, and TCP/IP socket
+communication, achieving approximately 54 MB/s indexing throughput.
+
+### [The Tech Blog](https://github.com/bycait27/tech-blog)
+
+A full-stack web application developed using Node.js,
+Express.js, and MySQL.
+
+An earlier project demonstrating my experience with web
+development, databases, and application deployment.
+
+## 🌱 Currently Exploring
+
+- Linux system administration
+- Command-line tools
+- Networking fundamentals
+- System troubleshooting
+- IT infrastructure
 
 ---
 
-📍 Chicago | 💼 [LinkedIn](https://linkedin.com/in/caitlin-ash) | 🌐 [Portfolio](https://caitlinash.io)
+📍 Chicago, IL |
+💼 [LinkedIn](https://linkedin.com/in/caitlin-ash) |
+🌐 [Portfolio](https://caitlinash.io)
