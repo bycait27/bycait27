@@ -53,5 +53,4 @@ development, databases, and application deployment.
 ---
 
 📍 Chicago, IL |
-💼 [LinkedIn](https://linkedin.com/in/caitlin-ash) |
-🌐 [Portfolio](https://caitlinash.io)
+💼 [LinkedIn](https://linkedin.com/in/caitlin-ash)
