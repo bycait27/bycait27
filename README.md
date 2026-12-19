@@ -19,8 +19,8 @@ or hanging out with my dog!
 
 - **Operating Systems:** Linux, macOS
 - **Programming:** Java
-- **Coursework:** Distributed Systems, Computer Systems,
-  Data Structures & Algorithms
+- **Academic Experience:** Distributed Systems, Multithreading,
+  TCP/IP Socket Programming
 - **Tools:** Git, GitHub
 - **Additional Exposure:** JavaScript, SQL, Docker
 
@@ -42,10 +42,10 @@ Express.js, and MySQL.
 An earlier project demonstrating my experience with web
 development, databases, and application deployment.
 
-## 🌱 Currently Exploring
+## 🌱 Currently Learning & Exploring
 
 - Linux system administration
-- Command-line tools
+- Command-line tools and scripting
 - Networking fundamentals
 - System troubleshooting
 - IT infrastructure
