@@ -8,9 +8,8 @@ development and computer science fundamentals, I've found that I
 particularly enjoy working in the terminal, exploring operating
 systems, and understanding how computers work behind the scenes.
 
-I'm currently shifting my focus toward systems administration and
-IT infrastructure, with the goal of developing practical experience
-in Linux administration, networking, and system troubleshooting.
+I'm currently exploring systems administration and IT infrastructure, with a 
+particular interest in Linux administration, networking, and system troubleshooting.
 
 Outside of tech, you'll usually find me reading, playing video games,
 or hanging out with my dog!
